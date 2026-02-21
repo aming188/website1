@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Nadal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>All About Rafael Nadal</h1>
+        <p><em>The King of Clay</em></p>
+        <nav>
+            <a href="#bio">Biography</a>
+            <a href="#stats">Achievements</a>
+            <a href="#slams">Grand Slam Tracker</a>
+            <a href="https://en.wikipedia.org/wiki/Rafael_Nadal">Learn More</a>
+        </nav>
+    </header>
+    <main>
+        <section id="bio">
+            <div class="bio-paragraphs">
+                <h2>Rafa's Life</h2>
+                <p>Nadal was born in Mallorca, Spain, on June 3rd 1986. He has a very good relationship with his uncle, Toni Nadal, who introduced him to tennis at a young age. Additionally, he was born into a well-off family, with his father being a businessman and his mother being a shopowner.</p>
+                <p>Nadal started training seriously in tennis with his uncle at the Manacor Tennis Club, although he enjoyed soccer as well. He had a successful junior career, and he turned pro in 2001. He soon won his first ATP match while still being a teenager, progressing very fast in the rankings and winning his first French Open in 2003. Nadal's biggest successes came in the late 2000s and early 2010s. During this period, he was able to win many Grand Slams and solidify his legacy as a clay-court specialist. He did endure slumps from time to time, even dropping out of the ATP top 10. However, Nadal clawed back and created some incredible moments for his legacy by winning the US Open and Australian Open late in his career. He has always been credited for his resilience, hard work, and mental strength, holding the notorious achievement of never smashing a racket in a competitive match.</p>
+                <p>Nadal has also given back to the community in meaningful ways, creating the Rafael Nadal Tennis Academy, which supports aspiring junior players both athletically and academically. He has supported many charities throughout the years, most notably during COVID and the 2010 Haiti Earthquake. His academy has produced some incredibly talented players over the years. <a href="https://en.wikipedia.org/wiki/Coleman_Wong">Coleman Wong</a>, <a href="https://en.wikipedia.org/wiki/Alexandra_Eala">Alex Eala</a>, and <a href="https://en.wikipedia.org/wiki/Casper_Ruud">Casper Ruud</a> have all trained with him in Spain. He retired from professional tennis in 2024, and is enjoying his time at home with family!</p>
+            </div>
+            <div class="bio-picture">
+                <img src="beijing2008.jpg" alt="Nadal wins the Men's Singles event at the Beijing 2008 Olympics" width="450px" height="300px">
+            </div>
+        </section>
+
+        <section id="stats">
+            <div class="stats-picture">
+                <img src="nadalfrenchopen.jpg" alt="Nadal with his French Open Trophy" width="450px" height="300px">
+            </div>
+            <div class="stats-achievements">
+                <div class="stats-achievements-list">
+                    <h2>Achievements</h2>
+                    <ul>
+                        <li>Over 90% clay court win rate</li>
+                        <li>2 Olympic Gold Medals</li>
+                        <li>Over 200 weeks as ATP World No. 1</li>
+                    </ul>
+                </div>
+
+                <div class="stats-achievements-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Tournament Category</th>
+                                <th>Titles Won</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Grand Slams</td>
+                                <td>22</td>
+                            </tr>
+                            <tr>
+                                <td>Masters 1000</td>
+                                <td>36</td>
+                            </tr>
+                            <tr>
+                                <td>All Tournaments</td>
+                                <td>92</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="slams">
+            <div class="slams-text">
+                <h2>Nadal's Grand Slams</h2>
+                <p>Click any of the four Grand Slams to see how many of each Nadal has won and view a fun fact as well!</p>
+            </div>
+            <div class="slams-buttons-list">
+                <button type="button" id="slam-button-ao">Australian Open</button>
+                <button type="button" id="slam-button-rg">French Open</button>
+                <button type="button" id="slam-button-wim">Wimbledon</button>
+                <button type="button" id="slam-button-uso">US Open</button>
+            </div>
+            <div class="slams-info-box">
+                <h4 id="slams-info-title"></h4>
+                <h4 id="slams-info-fact"></h4>
+            </div>
+        </section>
+
+        <footer id="form">
+            <form id="message_form">
+                <label for="message"><h3>Tell Nadal what you think his best achievement is!</h3></label>
+                <input type="text" id="message" name="message">
+                <div class="form-message">
+                    <button id="submit-button" type="Submit">Submit</button>
+                    <h4 id="submission-message"></h4>
+                </div> 
+            </form>
+        </footer>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

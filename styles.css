@@ -1,0 +1,175 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: white;
+    color: black;
+}
+
+header {
+    background-color: green;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: yellow;
+    margin: 0 15px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    font-weight: bold;
+}
+
+#bio {
+    display: flex;
+    align-items: center;
+    /* consulted: https://www.w3schools.com/cssref/css3_pr_gap.php */
+    gap: 40px;
+    padding: 40px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.bio-paragraphs {
+    flex: 1;
+}
+
+.bio-picture {
+    flex: 1;
+}
+
+.bio-picture img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+    background: white;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: green;
+    color: white;
+}
+
+#stats {
+    display: flex;       
+    align-items: center;  
+    gap: 300px;          
+    padding: 40px 110px 40px 40px;
+    max-width: 1100px;
+    margin: 0 auto;    
+}
+
+.stats-achievements-list, .stats-achievements-table {
+    flex: 1;          
+}
+
+.stats-picture {
+    flex: 1;         
+}
+
+.stats-picture img {
+    width: 110%;         
+    height: auto;
+    border-radius: 10px;
+}
+
+#slams {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+#slams-buttons-list {
+    display: flex;
+    gap: 10px;
+}
+
+#slam-button-ao, #slam-button-rg, #slam-button-wim, #slam-button-uso, #submit-button {
+    padding: 10px 15px;
+    background: white;
+    border: 2px solid green;
+    font-weight: bold;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#slam-button-ao:hover, #slam-button-rg:hover, #slam-button-wim:hover, #slam-button-uso:hover, #submit-button:hover {
+    background: green;
+    color: white;
+}
+
+.slams-text {
+    padding-bottom: 10px;
+}
+
+.slams-info-box {
+    background: white;
+    margin-top: 20px;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    border: 2px solid green;
+}
+
+#slams-info-title {
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+#slams-info-fact {
+    font-size: 20px;
+    color: green;
+    font-weight: bold;
+}
+
+form {
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+input {
+    width: 50%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 20px;
+    border: 2px solid green; 
+}
+
+.form-message {
+    display: flex;      
+    align-items: center; 
+    gap: 20px;
+}
+
+@media(max-width: 600px) {
+    #bio {
+        flex-direction: column;
+        text-align: center;
+    }
+}
